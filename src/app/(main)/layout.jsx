@@ -1,10 +1,10 @@
 import React from "react";
-import Header from "../components/shared/Header";
-import NavBar from "../components/shared/Navbar";
+import Header from "@/components/shared/Header";
+import NavBar from "@/components/shared/Navbar.jsx";
 
 const MainLayout = ({ children }) => {
     return (
-        <div className="bg-amber-300 text-4xl text-center p-20">
+        <div className="">
             <Header></Header>
             <NavBar></NavBar>
             {children}

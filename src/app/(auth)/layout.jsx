@@ -1,5 +1,5 @@
 import React from "react";
-import NavBar from "../components/shared/Navbar";
+import NavBar from "../../../public/components/shared/Navbar";
 
 const AuthLayout = ({ children }) => {
     return (
